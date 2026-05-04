@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AWS VPC Demo — Private Subnet Server</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #0f172a;
+      color: #e2e8f0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #1e293b;
+      border-radius: 12px;
+      padding: 40px;
+      max-width: 500px;
+      width: 100%;
+      border: 1px solid #334155;
+      text-align: center;
+    }
+    h1 { font-size: 2rem; margin-bottom: 8px; }
+    .subtitle { color: #94a3b8; margin-bottom: 32px; }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #334155;
+      font-size: 0.95rem;
+    }
+    .info-row:last-of-type { border-bottom: none; }
+    .label { color: #94a3b8; }
+    .value { color: #38bdf8; font-weight: 600; }
+    .badge {
+      display: inline-block;
+      background: #0ea5e9;
+      color: white;
+      padding: 4px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🌐 Hello from AWS!</h1>
+    <p class="subtitle">Served from a Private Subnet via ALB</p>
+
+    <div class="info-row">
+      <span class="label">Server</span>
+      <span class="value">Instance 1 — AZ-1</span>
+    </div>
+    <div class="info-row">
+      <span class="label">Subnet Type</span>
+      <span class="value">Private</span>
+    </div>
+    <div class="info-row">
+      <span class="label">Port</span>
+      <span class="value">8000</span>
+    </div>
+    <div class="info-row">
+      <span class="label">Load Balanced</span>
+      <span class="value">✅ Yes</span>
+    </div>
+
+    <span class="badge">AWS VPC Demo Project</span>
+  </div>
+</body>
+</html>
